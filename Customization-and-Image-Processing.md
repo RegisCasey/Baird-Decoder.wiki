@@ -1,5 +1,5 @@
 Introduced in version 1 is a section that allows you to add some "image processing" to the image *while* or *before* it is drawn out.
-This section, dubbed the **CUSTOMIZATION AND IMAGE PROCESSING** has a view things
+This section, dubbed **CUSTOMIZATION AND IMAGE PROCESSING** currently has two main settings to alter the appearance of the resulting image.
 
 ![image](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/785f06a4-e140-4b74-b79c-8de786cc92fe)
 
