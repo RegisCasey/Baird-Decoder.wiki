@@ -1,6 +1,8 @@
 Introduced in version 1 is a section that allows you to add some "image processing" to the image *while* or *before* it is drawn out.
 This section, dubbed the **CUSTOMIZATION AND IMAGE PROCESSING** has a view things
 
+![image](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/785f06a4-e140-4b74-b79c-8de786cc92fe)
+
 # TintTone
 The **TintTone** property is a tuple that makes up an RGB value. The RGB tuple is then added to the pixels while it is being drawn as a digital image, affecting the final image's color or brightness.
 
