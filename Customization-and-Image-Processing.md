@@ -1,5 +1,3 @@
-# Customization and Image Processing
-
 Introduced in version 1 is a section that allows you to add some "image processing" to the image *while* or *before* it is drawn out.
 This section, dubbed the **CUSTOMIZATION AND IMAGE PROCESSING** has a view things
 
