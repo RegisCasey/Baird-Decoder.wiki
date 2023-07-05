@@ -1,6 +1,7 @@
 *Be aware that going from v1 and onward, the Baird Decoder now supports reading samples from .wav files directly, rendering this process deprecated. Due to the fact that functionally, getting the samples from the text file and audio file are identical, currently we will not drop the option to use a text file if desired, but we will no longer provide support or add new features to this option. Despite this, we are still leaving the instructions to do this available in case of special use cases.*
 
-*Requires [Audacity](https://www.audacityteam.org/) (not included)*
+*Requires [Audacity](https://www.audacityteam.org/) (not included).*
+*Please note that the __exact__ instructions are dependent on your version of Audacity, and what platform you were using. You may have to take different steps than what is shown here*
 
 - Determine the resolution of the video (example 32 x 34)
 - Multiply the two numbers (32 x 24 = 1088 for instance). Remember that number.
@@ -16,7 +17,7 @@ sample rate to the number you got from multiplying the
 resolutions (1088hz for example)
 
 ![image](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/cca056d4-3e58-47c5-87f0-bcba190aac89)
-![image](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/a3acccb5-533a-4955-bc71-6354f5847e4d)
+![image](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/4ec1fa63-33c7-4db7-9687-f8221409aded)
 
 	Hint: You might need to change the sample rate to a 
 	preset before you can put in a custom one.
@@ -49,3 +50,5 @@ resolutions (1088hz for example)
 	`Output folder: (Where you can find it)`
 
 Your text file should look like this:
+
+![image](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/c04036be-59e5-400f-a4c8-f72cb9198638)
