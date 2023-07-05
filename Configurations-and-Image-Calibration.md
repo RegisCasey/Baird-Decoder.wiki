@@ -31,3 +31,22 @@ Set the `MultiFrame` value to `True` if your audio file contains more than one i
 *This value is only used if `MultiFrame` is set to `True`.*
 
 By default, the `FrameRate` is set to 1, but if your audio clip contains multiple image frames within one second, then you'll need to set this value accordingly to account for that framerate. This setting is important as the value is needed for a resampling equation within the code. (In other words, the image wouldn't display at the correct size without this value)
+
+# Image Calibration
+
+## VerticalOffset
+Shifts the image up or down to assist with framing an image.
+This example image had its `VerticalOffset` set to `30`.
+
+![2-vertplus30](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/ad38d016-2572-40da-a001-18d8711ad4fd)
+
+## HorizontalOffset
+Unknown, probably did something in v0.2, but now mimics `VerticalOffset`.
+
+## SlantCorrection
+Fixes slanting/askew image, leave `True` by default.
+Set `SlantCorrection` to 'False' only if slanting is happening with 'True' and changing the vertical resolution doesn't fix it.
+
+![2-SlantCorrectOff](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/557e2f91-7a5e-49c8-9ef2-038b9a3ead75)
+![2-SlantCorrectOn](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/ae75b616-ca47-4749-82e5-6bfff21a5664)
+
