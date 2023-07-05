@@ -1,1 +1,3 @@
 **Baird Decoder Wiki and Documentation**
+
+See the pages, I'm too lazy to fill this out for now...
