@@ -44,3 +44,17 @@ To demonstrate this, the left image had a highlight boost of 50, the middle had 
 
 Be advised that there is no histogram, and clipping is very much possible.
 It's only advised to use this in case a correction must be made to the image due to a flaw in the original sample.
+
+# INTERNAL PICTURE CONTROL
+**It is not advised to modify these values. Do not report bugs if you modify these values.**
+
+![image](https://github.com/RegisCasey/Baird-Decoder/assets/138264475/f9cc6f53-5e94-4932-a74b-fb355c2c587c)
+
+In the script, you are going to look for `def generateFramePalette(dump):`. In the `for val in dump:` loop, you will find two
+lines that can be modified to adjust how the program processes images.
+
+- `val = val * -255` - This converts the audio value to an RGB value, but "-255" can be modified to adjust the image **contrast**.
+-  `val = 255 - val - 164` - This inverts the image to a positive, but "164" can be modified to adjust the image **brightness**.
+
+**There should be no reason for these values to be changed.** The script was calibrated to ensure the most accurate image reproduction
+based on my testing, I'm only mentioning this for debugging purposes. Please use `TintTone` or `Levels` as it is a safer option.
